@@ -97,7 +97,7 @@
             <button onclick="switchTab('jp-cards')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-violet-700" data-target="jp-cards">🗣️ 日文手指溝通卡</button>
             <button onclick="switchTab('taxi-sos')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-sky-700" data-target="taxi-sos">🚕 計程車 & 緊急聯絡</button>
             <button onclick="switchTab('pace-radar')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-pink-700" data-target="pace-radar">⏱️ 配速 & 接人雷達</button>
-            <button onclick="switchTab('sake-gourmet')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-purple-700" data-target="sake-gourmet">🍶 清酒 & 美食圖鑑</button>
+            <button onclick="switchTab('sake-gourmet')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-purple-700" data-target="sake-gourmet">🍶 清酒活動 & 美食圖鑑</button>
             <button onclick="switchTab('wishlist-budget')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-teal-700" data-target="wishlist-budget">📝 願望清單 & 記帳</button>
         </div>
     </div>
@@ -106,477 +106,126 @@
     <div id="printable-content" class="max-w-6xl mx-auto bg-white shadow-xl rounded-xl overflow-hidden min-h-[700px] mb-10 border border-slate-100">
 
         <!-- ========================================== -->
-        <!-- TAB 1: ITINERARY (6天行程總表)               -->
+        <!-- TAB 9: SAKE & GOURMET (清酒活動 & 美食點餐圖鑑) -->
         <!-- ========================================== -->
-        <div id="itinerary" class="tab-content active">
-            <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 text-white p-6 md:p-8">
-                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
-                    <div>
-                        <h1 class="text-2xl md:text-3xl font-extrabold mb-1.5">名古屋 ➔ 伊勢神宮 ➔ 松阪 ➔ 鳥羽 6天5夜</h1>
-                        <p class="text-slate-300 text-sm">2026.12.03 (四) – 12.08 (二) · 孝親賞楓、伊勢半馬破紀錄、美食掃貨全制霸</p>
-                    </div>
-                    <div class="bg-white/10 border border-white/20 rounded-lg px-4 py-2 text-xs text-slate-200 space-y-0.5">
-                        <div><strong>去程：</strong>12/3 JL8670｜TPE T2 15:50 ➔ NGO T1 19:25</div>
-                        <div><strong>回程：</strong>12/8 JL8671｜NGO T1 12:05 ➔ TPE T2 14:40</div>
-                    </div>
+        <div id="sake-gourmet" class="tab-content">
+            <div class="p-5 md:p-8 space-y-6 bg-purple-50/40">
+                <div class="bg-gradient-to-r from-purple-800 via-indigo-900 to-slate-900 text-white p-6 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-extrabold mb-1">🍶 2026/12/3–12/8 名古屋＆伊勢清酒活動與微醺攻略</h2>
+                    <p class="text-purple-100 text-sm">12 月初正好是冬季限定「しぼりたて（初榨新酒）」黃金季節！收錄 3 場免繞路限定活動、伊勢神宮門口必喝 2 站，以及必追地酒與美食點餐圖鑑。</p>
                 </div>
-            </div>
 
-            <div class="p-5 md:p-8 space-y-8">
-
-                <!-- Day 1 -->
-                <div class="flex gap-4 relative">
-                    <div class="flex flex-col items-center">
-                        <div class="w-9 h-9 rounded-full flex items-center justify-center bg-slate-800 text-white text-sm z-10 shadow font-bold">✈️</div>
-                        <div class="absolute top-9 bottom-0 w-0.5 bg-slate-200 left-[18px]"></div>
-                    </div>
-                    <div class="flex-1 pb-8">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h2 class="text-lg font-extrabold text-slate-900">Day 1｜12/3 (四・今日)</h2>
-                            <span class="px-2 py-0.5 bg-slate-100 text-slate-700 text-xs font-bold rounded">飛抵名古屋 ➔ 入住久屋大通</span>
-                        </div>
-                        <div class="space-y-3.5 mt-4">
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">12:30</div><div class="text-sm"><h4 class="font-bold">出門前往桃園國際機場「第二航廈（T2）」</h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">13:15–13:45</div><div class="text-sm"><h4 class="font-bold">TPE 第二航廈（T2）日本航空（JAL）櫃檯報到、托運、過安檢</h4><p class="text-xs text-slate-500 mt-0.5">今日系統預計登機門 <strong>D7</strong>（仍以登機證與現場看板為準）；起飛前 60 分鐘（14:50）關櫃。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">15:50–19:25</div><div class="text-sm"><h4 class="font-bold text-indigo-800">搭乘日本航空 JL8670 飛往名古屋中部國際機場（T1）</h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">19:25–20:35</div><div class="text-sm"><h4 class="font-bold">出示 VJW 3 人 QR Code 入境領行李 ➔ 買名鐵 μ-SKY</h4><p class="text-xs text-slate-500 mt-0.5">步行至 2 樓連通廣場（Access Plaza）「名鐵中部國際機場站」，購票 <strong>μ-SKY（¥1,430／人）</strong>，前往 <strong>1 號月台</strong>。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">20:37–21:05</div><div class="text-sm"><h4 class="font-bold">搭乘名鐵 μ-SKY 直達「名鐵名古屋站」（28 分鐘）</h4><p class="text-xs text-slate-500 mt-0.5">大行李箱放車廂前後行李架。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">21:05–21:25</div><div class="text-sm"><h4 class="font-bold text-emerald-700">🏆 推薦搭計程車直達「名古屋久樂竹飯店久屋大通」</h4><p class="text-xs text-slate-500 mt-0.5">車程約 10 分鐘，3 人平攤約 ¥1,600～¥1,800，免扛大箱轉地鐵！（備案：櫻通線搭 2 站至久屋大通站或東山線至榮站，走電梯出口）</p></div></div>
-                            <div class="border-l-4 border-rose-500 p-3.5 bg-rose-50 rounded-r-lg shadow-sm">
-                                <div class="font-bold text-rose-900 text-sm flex flex-wrap items-center gap-2">
-                                    <span>⚠️ 21:25–21:45 Check-in 櫃檯必做任務</span>
-                                    <a href="https://www.google.com/maps/search/?api=1&query=くれ竹イン名古屋久屋大通" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-white hover:bg-blue-50 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍飯店地圖</a>
+                <!-- 🌟 期間限定清酒活動（2026/12/4 – 12/7） -->
+                <div class="space-y-4">
+                    <h3 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">🌟 期間限定清酒活動（2026/12/4 – 12/7 實測舉辦中！）</h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <!-- 活動 1：中日大樓福島地酒祭 -->
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-amber-500 shadow-sm space-y-2.5">
+                            <div class="flex flex-wrap justify-between items-start gap-2">
+                                <div>
+                                    <span class="px-2.5 py-0.5 bg-amber-100 text-amber-900 text-xs font-extrabold rounded-full">🏆 最順路！走路就到</span>
+                                    <h4 class="font-extrabold text-slate-900 text-base md:text-lg mt-1.5">1. 福島地酒＆發酵美食祭（ふくしまうまいものフェア）</h4>
                                 </div>
-                                <div class="text-xs text-rose-800 mt-1">立刻向櫃檯索取 <strong>2 張「黑貓宅急便元払い（預付）託運單」</strong>（直接出示手指卡 #1），回房先填好，12/5 早上不慌亂！</div>
+                                <a href="https://www.google.com/maps/search/?api=1&query=中日ビル+名古屋" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍 中日大樓地圖</a>
                             </div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">21:50–22:50</div><div class="text-sm"><h4 class="font-bold">宵夜：世界の山ちゃん（夢幻手羽先）或 一蘭拉麵</h4><p class="text-xs text-slate-500 mt-0.5">順便在超商買飲用水與隔天零食。</p></div></div>
+                            <div class="text-xs md:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                                <p><strong>地點：</strong> 中日大樓（中日ビル 5F「全國中心廣場」＆ 2F「SAKAeL MARCHE」）— 榮商圈核心，離「久樂竹飯店久屋大通」超近！</p>
+                                <p><strong>活動時間：</strong> 5F 地酒試飲主會場 <strong>12/4 (五) ～ 12/6 (日) 11:00–18:00</strong>（12/6 至 17:00）；2F 物產展 12/1–12/7 10:00–20:00。</p>
+                                <p><strong>活動亮點：</strong> 日本新酒鑑評會金賞常勝軍！5F 採票券制有償試飲，集結 <strong>ほまれ酒造、大和川酒造店（弥右衛門）、純米大吟釀「磐城壽 ゆい」、純米吟釀「歸宴（生）」</strong> 與發酵下酒菜，喝喜歡可直接買整瓶帶走。</p>
+                            </div>
+                            <div class="bg-amber-50 border border-amber-200 px-3.5 py-2 rounded-lg text-xs font-bold text-amber-950">
+                                👉 最佳插入時段：Day 2｜12/4 (五) 15:30 – 17:30（逛完德川園回榮商圈後、去久屋大通聖誕市集前，順路進中日大樓 5F 喝兩杯暖身剛剛好！）
+                            </div>
                         </div>
-                    </div>
-                </div>
 
-                <!-- Day 2 -->
-                <div class="flex gap-4 relative">
-                    <div class="flex flex-col items-center">
-                        <div class="w-9 h-9 rounded-full flex items-center justify-center bg-amber-600 text-white text-sm z-10 shadow font-bold">🍁</div>
-                        <div class="absolute top-9 bottom-0 w-0.5 bg-slate-200 left-[18px]"></div>
-                    </div>
-                    <div class="flex-1 pb-8">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h2 class="text-lg font-extrabold text-slate-900">Day 2｜12/4 (五)</h2>
-                            <span class="px-2 py-0.5 bg-amber-100 text-amber-800 text-xs font-bold rounded">☀️ 晴朗 11–18°C · 賞楓高峰 ＆ 聖誕市集開幕</span>
-                        </div>
-                        <div class="space-y-3.5 mt-4">
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">08:00–08:45</div><div class="text-sm"><h4 class="font-bold">飯店早餐 ＆ 💊 隨餐吃 1 顆還原型 Q10（100mg）＋ 1 顆活性 B 群</h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">09:00</div><div class="text-sm"><h4 class="font-bold">購買「名古屋地下鐵 24 小時券（¥760／人）」或刷 IC 卡</h4><p class="text-xs text-slate-500 mt-0.5">⚠️ 近鐵 5 日券不能搭名古屋地鐵！久屋大通站搭<strong>名城線（紫線・左回）</strong>至「熱田神宮西站（M27）」（15 分），4 號出口走 10 分。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">09:30–10:45</div><div class="text-sm"><h4 class="font-bold text-amber-800 flex flex-wrap items-center gap-1.5">【白鳥庭園】池泉迴遊式庭園＆雪吊紅葉 <a href="https://www.google.com/maps/search/?api=1&query=白鳥庭園+名古屋" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-500 mt-0.5">園區平緩好走，幫爸媽在清羽亭茶室附近拍紅葉倒影美照。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">10:45–11:10</div><div class="text-sm"><h4 class="font-bold flex flex-wrap items-center gap-1.5">搭短程計程車（5 分、¥700–¥800）至【熱田蓬萊軒 神宮店】 <a href="https://www.google.com/maps/search/?api=1&query=あつた蓬莱軒+神宮店" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-rose-600 font-bold mt-0.5">🔥 11:10 搶先抽號碼牌！登記 3 位大人領取叫號入場時間（通常約 12:00 入座）。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">11:15–12:00</div><div class="text-sm"><h4 class="font-bold flex flex-wrap items-center gap-1.5">趁候位空檔參拜隔壁【熱田神宮】 <a href="https://www.google.com/maps/search/?api=1&query=熱田神宮" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-500 mt-0.5">參拜草薙劍神殿，漫步千年大楠樹森林步道。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">12:00–13:15</div><div class="text-sm"><h4 class="font-bold text-amber-700">午餐：【熱田蓬萊軒 神宮店】鰻魚飯三吃（ひつまぶし）</h4><p class="text-xs text-slate-500 mt-0.5">一吃原味、二吃加海苔蔥花芥末、三吃淋高湯變茶泡飯。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">13:20–15:30</div><div class="text-sm"><h4 class="font-bold text-red-700 flex flex-wrap items-center gap-1.5">【德川園】賞楓高峰（2026 預測 12/4 見頃最高峰！） <a href="https://www.google.com/maps/search/?api=1&query=徳川園+名古屋" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-500 mt-0.5">計程車 15 分直達（或名城線至大曾根站走 10 分）。若爸媽累了可彈性改逛「大須商店街」或名站運動用品店。</p></div></div>
-                            <div class="bg-indigo-50 border border-indigo-200 p-3.5 rounded-lg">
-                                <div class="font-bold text-indigo-900 text-sm mb-1.5">✨ 16:00–20:15 晚間精彩二選一（視體力決定）</div>
-                                <ul class="text-xs text-indigo-900 space-y-1.5 list-disc pl-4">
-                                    <li><strong>選項 A【名花之里（なばなの里）】</strong> <a href="https://www.google.com/maps/search/?api=1&query=なばなの里" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-1.5 py-0.5 bg-white text-blue-700 text-[11px] rounded-full border border-blue-200 font-bold no-print">📍地圖</a>：近鐵名古屋站<strong>首次刷近鐵 5 日券</strong>進站，搭準急／急行 19 分至「近鐵長島站」➔ 轉直達接駁巴（10 分、¥250）。必看鏡池夜楓＋200m 光之隧道，建議 19:30 前搭車返程。</li>
-                                    <li><strong>選項 B【2026 名古屋聖誕市集開幕首日】</strong>：回久屋大通公園喝熱紅酒、吃德式香腸、看 MIRAI TOWER 夜景，順逛榮商圈。</li>
+                        <!-- 活動 2：JR 名古屋高島屋 B2 -->
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-purple-600 shadow-sm space-y-2.5">
+                            <div class="flex flex-wrap justify-between items-start gap-2">
+                                <div>
+                                    <span class="px-2.5 py-0.5 bg-purple-100 text-purple-900 text-xs font-extrabold rounded-full">🎯 零繞路！原本就會去</span>
+                                    <h4 class="font-extrabold text-slate-900 text-base md:text-lg mt-1.5">2. JR 名古屋高島屋 B2「和酒藏元試飲販售會」</h4>
+                                </div>
+                                <a href="https://www.google.com/maps/search/?api=1&query=ジェイアール名古屋タカシマヤ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍 高島屋地圖</a>
+                            </div>
+                            <div class="text-xs md:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                                <p><strong>地點與時間：</strong> JR 名古屋高島屋 B2 和酒賣場｜<strong>12/2 (三) ～ 12/8 (二) 10:00–20:00</strong>（完美涵蓋整趟旅程！）</p>
+                                <ul class="list-disc pl-5 space-y-1">
+                                    <li><strong>🍶［山形縣］月山酒造／代表銘柄「銀嶺月山」：</strong> 東北山形名水釀造的透明感美酒，非常值得現場試喝冬季限定款。</li>
+                                    <li><strong>🥃［鹿兒島縣］濱田酒造／代表銘柄「赤兔馬」：</strong> 日本超人氣高階芋燒酎，香氣華麗不嗆口。</li>
                                 </ul>
                             </div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">21:00–22:00</div><div class="text-sm"><h4 class="font-bold">回久樂竹飯店做「行李分流」打包</h4><p class="text-xs text-slate-500 mt-0.5"><strong>輕裝背包（3人背去三重）</strong>：2天換洗衣物、跑馬全套裝備、護照、保健藥盒。<br><strong>2 咖大箱（明早寄黑貓）</strong>：多餘衣物與戰利品，再次核對三井花園收件地址與 <code>12/7宿泊 / Lee Kuowei</code>。</p></div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Day 3 -->
-                <div class="flex gap-4 relative">
-                    <div class="flex flex-col items-center">
-                        <div class="w-9 h-9 rounded-full flex items-center justify-center bg-indigo-600 text-white text-sm z-10 shadow font-bold">⛩️</div>
-                        <div class="absolute top-9 bottom-0 w-0.5 bg-slate-200 left-[18px]"></div>
-                    </div>
-                    <div class="flex-1 pb-8">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h2 class="text-lg font-extrabold text-slate-900">Day 3｜12/5 (六)</h2>
-                            <span class="px-2 py-0.5 bg-indigo-100 text-indigo-800 text-xs font-bold rounded">☀️ 晴朗 7–20°C · 寄大行李 ➔ 伊勢神宮 ＆ 賽前儲碳</span>
-                        </div>
-                        <div class="space-y-3.5 mt-4">
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">07:20–08:20</div><div class="text-sm"><h4 class="font-bold">早餐（💊 Q10 + B 群）➔ 08:05 退房寄出 2 咖黑貓大行李</h4><p class="text-xs text-slate-500 mt-0.5">現場付清運費（約 ¥2,200–¥2,500／咖），<strong>務必收好託運單追蹤收據聯！</strong></p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">09:10–10:16</div><div class="text-sm"><h4 class="font-bold text-indigo-800 flex flex-wrap items-center gap-1.5">🚅 近鐵特急 Vistacar（3號車 二樓 12A・12B・12C）直達松阪 <button onclick="copyRaw('A38129')" class="bg-indigo-50 hover:bg-indigo-100 px-1.5 py-0.5 rounded font-mono text-xs border border-indigo-200 no-print">A38129 📋</button></h4><p class="text-xs text-slate-500 mt-0.5">刷近鐵 5 日券進站直接入座，Train No. 6915，遇查票秀截圖。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">10:20–10:30</div><div class="text-sm"><h4 class="font-bold flex flex-wrap items-center gap-1.5">出松阪站走 1 分鐘至【松阪 Ace Inn】寄放輕裝背包（出示手指卡 #2） <a href="https://www.google.com/maps/search/?api=1&query=エースイン松阪" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">10:45–12:00</div><div class="text-sm"><h4 class="font-bold flex flex-wrap items-center gap-1.5">松阪搭近鐵急行（18 分）至伊勢市站 ➔ 參拜【伊勢神宮・外宮】 <a href="https://www.google.com/maps/search/?api=1&query=伊勢神宮+外宮" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-500 mt-0.5">南口直走 5 分鐘即達，步道平緩莊嚴。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">12:05–15:15</div><div class="text-sm"><h4 class="font-bold text-amber-800 flex flex-wrap items-center gap-1.5">搭三重交通巴士至【伊勢神宮・內宮】＆【おはらい町・托福橫丁】 <a href="https://www.google.com/maps/search/?api=1&query=伊勢神宮+内宮" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-600 mt-0.5">13:30 賽前完美儲碳午餐：<strong>伊勢烏龍麵（伊勢うどん）</strong>（極軟好消化高碳水）＋ <strong>赤福本店</strong>現捏赤福餅配熱番茶！</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">15:30–16:25</div><div class="text-sm"><h4 class="font-bold">內宮前搭巴士（6 分）至五十鈴川站 ➔ 近鐵急行（25 分）返松阪</h4><p class="text-xs text-slate-500 mt-0.5">16:25 回松阪 Ace Inn 領回背包 Check-in 休息。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">18:00–19:15</div><div class="text-sm"><h4 class="font-bold">晚餐：松阪站周邊吃清爽高碳水料理（白飯定食／清淡拉麵／松阪雞燒肉）</h4><p class="text-xs text-rose-600 font-bold mt-0.5">⚠️ 賽前晚餐忌生食、忌過辣、忌高油脂，保護明早腸胃！</p></div></div>
-                            <div class="border-l-4 border-violet-500 p-3.5 bg-violet-50 rounded-r-lg">
-                                <div class="font-bold text-violet-900 text-sm">🌙 20:30 裝備桌面總點檢 ＆ 21:30 助眠補給</div>
-                                <div class="text-xs text-violet-800 mt-1">點檢護照正本（夾鏈袋防水）、<code>E00090306790</code>、parkrun 排汗衫、別針、凡士林、雨衣、GPS 手錶與寄物袋乾衣。<br><strong>21:30 💊 吞 1 顆左旋茶胺酸（200mg）</strong>進入深層好眠！</div>
+                            <div class="bg-purple-50 border border-purple-200 px-3.5 py-2 rounded-lg text-xs font-bold text-purple-950">
+                                👉 最佳插入時段：Day 5｜12/7 (一) 19:00 – 19:55（原本就會去高島屋 B2 買「醸し人九平次／蓬萊泉」，順便免費試喝駐點藏元，喜歡一起辦免稅塞進 138kg 行李！）
                             </div>
                         </div>
-                    </div>
-                </div>
 
-                <!-- Day 4 -->
-                <div class="flex gap-4 relative">
-                    <div class="flex flex-col items-center">
-                        <div class="w-9 h-9 rounded-full flex items-center justify-center bg-rose-600 text-white text-sm z-10 shadow font-bold">🔥</div>
-                        <div class="absolute top-9 bottom-0 w-0.5 bg-slate-200 left-[18px]"></div>
-                    </div>
-                    <div class="flex-1 pb-8">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h2 class="text-lg font-extrabold text-rose-700">Day 4｜12/6 (日) 🔥 決戰伊勢半馬</h2>
-                            <span class="px-2 py-0.5 bg-rose-100 text-rose-800 text-xs font-bold rounded">🌧️ 曇一時雨 11–20°C · 泡溫泉 ➔ 鳥羽水族館 ➔ 松阪牛慶功</span>
-                        </div>
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-4">
-                            <div class="bg-rose-50/70 border border-rose-200 p-3.5 rounded-lg text-xs space-y-1.5">
-                                <div class="font-extrabold text-rose-900 text-sm">🏃‍♂️ 跑者作戰軸（詳細見第 3 分頁）</div>
-                                <p><strong>05:45</strong> 起床抹凡士林套雨衣 ➔ 7-11 買飯糰香蕉（<strong>06:15 💊 Q10 + B群</strong>）</p>
-                                <p><strong>06:31</strong> 松阪搭普通車至五十鈴川（07:01）➔ 免費接駁巴至 Sun Arena</p>
-                                <p><strong>07:30</strong> 憑護照正本＋<code>E00090306790</code> 領號碼布寄物 ➔ <strong>08:00 💊 牛磺酸</strong></p>
-                                <p><strong>09:00 🏁 START！</strong> 11–20°C 飄雨極利散熱破紀錄，每 5K 補水！</p>
-                            </div>
-                            <div class="bg-sky-50/70 border border-sky-200 p-3.5 rounded-lg text-xs space-y-1.5">
-                                <div class="font-extrabold text-sky-900 text-sm">👨‍👩‍👦 爸媽輕鬆平行軸（睡飽再出門！）</div>
-                                <p><strong>08:00–09:00</strong> 在松阪 Ace Inn 睡到自然醒、從容吃早餐</p>
-                                <p><strong>09:30–10:00</strong> 松阪站刷近鐵 5 日券搭急行／普通至五十鈴川站</p>
-                                <p><strong>10:15–10:35</strong> 搭大會免費接駁巴抵達 Sun Arena 室內看台等衝線！</p>
-                            </div>
-                        </div>
-                        <div class="space-y-3.5 mt-4">
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-rose-600 pt-0.5">11:10–11:45</div><div class="text-sm"><h4 class="font-bold text-rose-700 flex flex-wrap items-center gap-1.5">🏆 FINISH！衝線完賽與爸媽會合拍照 <a href="https://www.google.com/maps/search/?api=1&query=三重県営サンアリーナ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍Sun Arena</a></h4><p class="text-xs text-slate-600 mt-0.5">套乾外套防著涼，黃金 30 分鐘吃豆漿／飯糰／香蕉（若有帶 NAC 此時隨餐服用）。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">12:15–13:45</div><div class="text-sm"><h4 class="font-bold text-cyan-800 flex flex-wrap items-center gap-1.5">♨️ 搭大會免費接駁車直達【伊勢・船江溫泉 みたすの湯】 <a href="https://www.google.com/maps/search/?api=1&query=伊勢+船江温泉+みたすの湯" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-500 mt-0.5">碳酸泉大浴場＋露天風呂＋桑拿，徹底洗去雨水濕冷與乳酸，換上乾淨便服！</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">13:55–16:45</div><div class="text-sm"><h4 class="font-bold text-blue-800 flex flex-wrap items-center gap-1.5">🐬 雨天全室內景點：【鳥羽水族館】 <a href="https://www.google.com/maps/search/?api=1&query=鳥羽水族館" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-500 mt-0.5">溫泉搭計程車 5 分至伊勢市站 ➔ 搭近鐵急行 15 分至鳥羽站。<strong>買票出示近鐵 5 日券享折扣！</strong>看全日本唯一儒艮、海獺與海獅秀。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">17:00–17:35</div><div class="text-sm"><h4 class="font-bold">鳥羽站搭近鐵急行返松阪 ➔ 回 Ace Inn 放戰利品小憩 40 分鐘</h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">18:30 / 19:00</div><div class="text-sm"><h4 class="font-bold text-red-700">🥩 頂級 A5 松阪牛慶功宴！</h4><p class="text-xs text-slate-600 mt-0.5">名店推薦：一升瓶燒肉、和田金、牛銀本店或松阪まるよし（現場候位可 17:45 或 19:45 錯峰；壽喜燒出示手指卡 #4 要椅子席）。飯後可順喝一杯三重地酒「作（ZAKU）」或「而今」乾杯！</p></div></div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Day 5 -->
-                <div class="flex gap-4 relative">
-                    <div class="flex flex-col items-center">
-                        <div class="w-9 h-9 rounded-full flex items-center justify-center bg-orange-600 text-white text-sm z-10 shadow font-bold">🦞</div>
-                        <div class="absolute top-9 bottom-0 w-0.5 bg-slate-200 left-[18px]"></div>
-                    </div>
-                    <div class="flex-1 pb-8">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h2 class="text-lg font-extrabold text-slate-900">Day 5｜12/7 (一)</h2>
-                            <span class="px-2 py-0.5 bg-orange-100 text-orange-800 text-xs font-bold rounded">🌧️ 陣雨 13–21°C · 鳥羽活龍蝦 ➔ 北返名古屋大掃貨</span>
-                        </div>
-                        <div class="space-y-3.5 mt-4">
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">08:20–09:50</div><div class="text-sm"><h4 class="font-bold">早餐（💊 Q10 + B 群）➔ 09:15 退房 ➔ 近鐵急行（35 分）抵「近鐵鳥羽站」</h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">10:00–12:15</div><div class="text-sm"><h4 class="font-bold text-orange-700 flex flex-wrap items-center gap-1.5">🦞 全室內零淋雨：【鳥羽一番街】活伊勢龍蝦大餐 <a href="https://www.google.com/maps/search/?api=1&query=鳥羽一番街" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a></h4><p class="text-xs text-slate-600 mt-0.5">出站走 2F 室內連通道直達。<strong>10:30 食堂開門搶頭香！</strong>直上 3F（推薦「秀丸」或「鳥羽めし 浜辺屋」）現點活伊勢龍蝦（造り＋蝦頭免費煮味噌湯）、烤大鮑魚、大蛤蜊、海膽鮭魚卵丼；11:30 逛 1–2F 買珍珠與伊勢茶。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">12:30–14:15</div><div class="text-sm"><h4 class="font-bold">刷近鐵 5 日券搭近鐵特急北返名古屋（約 1 小時 35 分，車上補眠）</h4></div></div>
-                            <div class="border-l-4 border-emerald-500 p-3.5 bg-emerald-50 rounded-r-lg shadow-sm">
-                                <div class="font-bold text-emerald-900 text-sm flex flex-wrap items-center gap-2">
-                                    <span>🎁 14:15–15:00 入住【三井花園飯店名古屋普米爾（18F 大廳）】領兩大寶物</span>
-                                    <a href="https://www.google.com/maps/search/?api=1&query=三井ガーデンホテル名古屋プレミア" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2 py-0.5 bg-white hover:bg-blue-50 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍飯店地圖</a>
+                        <!-- 活動 3：勲碧酒造 前日祭 -->
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-indigo-600 shadow-sm space-y-2.5">
+                            <div class="flex flex-wrap justify-between items-start gap-2">
+                                <div>
+                                    <span class="px-2.5 py-0.5 bg-indigo-100 text-indigo-900 text-xs font-extrabold rounded-full">🏮 硬核酒藏派可選</span>
+                                    <h4 class="font-extrabold text-slate-900 text-base md:text-lg mt-1.5">3. 勲碧酒造「第 23 回 新酒祭（前日祭）」</h4>
                                 </div>
-                                <div class="text-xs text-emerald-800 mt-1">走地下連通道 6–8 分鐘抵達。出示護照＋手指卡 #3 一次領回：<strong>1. 黑貓 2 咖大行李箱</strong> ＋ <strong>2. TreFac 紅色棒球外套（261202233739622800）</strong>。</div>
+                                <a href="https://www.google.com/maps/search/?api=1&query=勲碧酒造+愛知県江南市" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-3 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍 勲碧酒造地圖</a>
                             </div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">15:30–22:00</div><div class="text-sm"><h4 class="font-bold text-amber-700">🛍️ 名古屋站按「打烊時間」精準掃貨（詳見第 5 分頁＋速算器）</h4><p class="text-xs text-slate-600 mt-0.5">15:30 Gate Tower / 無印 / Uniqlo ➔ 17:45 矢場とん味噌豬排 ➔ <strong>19:00 高島屋 B2 清酒 & B1 伴手禮（20:00 打烊）</strong> ➔ <strong>20:00 Bic Camera 西口（21:00 打烊）</strong> ➔ <strong>21:00 千里馬藥局（22:00 打烊）</strong>。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">22:15</div><div class="text-sm"><h4 class="font-bold">18 樓高空 SPA 大浴場泡湯看夜景 ➔ 裝箱打包</h4><p class="text-xs text-slate-500 mt-0.5">清酒用髒衣服包緊塞硬殼箱正中央；免稅透明封口袋回台前絕不可拆封。</p></div></div>
+                            <div class="text-xs md:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                                <p><strong>地點與時間：</strong> 勲碧酒造（愛知縣江南市）｜平日限定「前日祭」：<strong>12/4 (五) 13:00 – 16:00</strong>（正式祭典為 12/5–6）。</p>
+                                <p><strong>活動亮點：</strong> 1915 年創業的木曾川名水百年酒藏，入場免費，現場可付費試飲今年剛榨出的「しぼりたて」初榨新酒與藏元限定酒。</p>
+                                <p><strong>交通方式：</strong> 名鐵名古屋站搭「名鐵犬山線急行」約 20 分鐘至<strong>「布袋站」</strong>下車（⚠️ 免費接駁車僅 12/5–6 運行，12/4 需從布袋站步行或搭短程計程車約 5 分鐘）。</p>
+                            </div>
+                            <div class="bg-indigo-50 border border-indigo-200 px-3.5 py-2 rounded-lg text-xs font-bold text-indigo-950">
+                                👉 最佳插入時段：Day 2｜12/4 (五) 下午（若想把「德川園／大須」換成真正的日本酒藏巡禮可衝這場）。
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Day 6 -->
-                <div class="flex gap-4 relative">
-                    <div class="flex flex-col items-center">
-                        <div class="w-9 h-9 rounded-full flex items-center justify-center bg-slate-700 text-white text-sm z-10 shadow font-bold">🏠</div>
-                    </div>
-                    <div class="flex-1 pb-4">
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h2 class="text-lg font-extrabold text-slate-900">Day 6｜12/8 (二)</h2>
-                            <span class="px-2 py-0.5 bg-slate-200 text-slate-800 text-xs font-bold rounded">優雅撤退返台</span>
-                        </div>
-                        <div class="space-y-3.5 mt-4">
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">07:30–08:15</div><div class="text-sm"><h4 class="font-bold">巡視房間（確認 3 本護照、TreFac 外套、退稅單據）➔ 08:15 18F 退房</h4></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">08:25–09:30</div><div class="text-sm"><h4 class="font-bold">前往中部國際機場（T1）二選一</h4><p class="text-xs text-slate-500 mt-0.5"><strong>行李 ≤ 3 件：</strong>飯店 B1 走地下通道 6–8 分至名鐵名古屋站搭 08:50 / 09:00 μ-SKY（28 分、¥1,430）。<br><strong>行李 4–6 件（買爆模式）：</strong>預約 08:30 七人座專車 1F 大廳直達 T1 門口。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">09:45–11:25</div><div class="text-sm"><h4 class="font-bold">T1 3 樓 JAL 櫃檯托運 ➔ 出境免稅店最後補貨</h4><p class="text-xs text-slate-500 mt-0.5">推薦：赤福餅、坂角總本舖蝦餅、蝦仙貝之里、Royce、白色戀人（免稅提袋直接手提上機不佔托運額度）。</p></div></div>
-                            <div class="flex gap-3"><div class="w-20 shrink-0 text-xs font-mono font-bold text-slate-500 pt-0.5">12:05–14:40</div><div class="text-sm"><h4 class="font-bold text-indigo-800">搭乘 JL8671 準時起飛 ➔ 14:40 平安降落 TPE 第二航廈（T2）✈️</h4></div></div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- TAB 2: TICKETS & HOTELS (檢核 & 票券住宿)    -->
-        <!-- ========================================== -->
-        <div id="tickets-hotels" class="tab-content">
-            <div class="p-5 md:p-8 space-y-8 bg-indigo-50/40">
-                <div class="bg-gradient-to-r from-indigo-700 to-slate-900 text-white p-6 rounded-xl shadow-lg">
-                    <h2 class="text-2xl font-extrabold mb-1">🎫 出發倒數檢核 ＆ 核心票券住宿總控表</h2>
-                    <p class="text-indigo-100 text-sm">勾選項目會自動儲存在手機本機；點擊任何單號按鈕即可一鍵複製！</p>
-                </div>
-
-                <!-- 1. 出發前最後倒數檢核 (可勾選 + localStorage 自動記憶) -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="bg-white p-6 rounded-xl border-t-4 border-rose-500 shadow-sm">
-                        <div class="flex justify-between items-center mb-3">
-                            <h3 class="font-extrabold text-slate-800 text-lg flex items-center gap-2">🎒 隨身背包必帶（絕不可放托運！）</h3>
-                            <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">💾 自動記憶</span>
-                        </div>
-                        <div class="space-y-3 text-sm text-slate-700">
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="carry-passport" class="mt-1 w-4 h-4 rounded accent-rose-600 shrink-0">
-                                <span><strong>護照正本 × 3 本</strong>（搭機＋12/6 伊勢半馬領號碼布強制核對正本）</span>
-                            </label>
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="carry-power" class="mt-1 w-4 h-4 rounded accent-rose-600 shrink-0">
-                                <span>行動電源、手機充電線、跑步 GPS 手錶與充電線</span>
-                            </label>
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="carry-cards" class="mt-1 w-4 h-4 rounded accent-rose-600 shrink-0">
-                                <span>信用卡：<strong>國泰 CUBE 卡</strong>（App 確認切「趣旅行」全程不切）、<strong>中信 uniopen 卡</strong></span>
-                            </label>
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="carry-screenshots" class="mt-1 w-4 h-4 rounded accent-rose-600 shrink-0">
-                                <span>手機相簿必存截圖：VJW 3 人 QR Code、近鐵特急 <button type="button" onclick="event.preventDefault();copyRaw('A38129')" class="bg-slate-100 hover:bg-indigo-100 px-1.5 py-0.5 rounded font-mono font-bold text-indigo-800 border border-slate-200">A38129 📋</button>、半馬報到號 <button type="button" onclick="event.preventDefault();copyRaw('E00090306790')" class="bg-slate-100 hover:bg-rose-100 px-1.5 py-0.5 rounded font-mono font-bold text-rose-800 border border-slate-200">E00090306790 📋</button>、Agoda <button type="button" onclick="event.preventDefault();copyRaw('1803439155')" class="bg-slate-100 hover:bg-emerald-100 px-1.5 py-0.5 rounded font-mono font-bold text-emerald-800 border border-slate-200">1803439155 📋</button> 與代收信、TreFac <button type="button" onclick="event.preventDefault();copyRaw('261202233739622800')" class="bg-slate-100 hover:bg-emerald-100 px-1.5 py-0.5 rounded font-mono font-bold text-emerald-800 border border-slate-200">261202233739622800 📋</button></span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="bg-white p-6 rounded-xl border-t-4 border-emerald-500 shadow-sm">
-                        <div class="flex justify-between items-center mb-3">
-                            <h3 class="font-extrabold text-slate-800 text-lg flex items-center gap-2">🧳 托運行李必放（出發前最後檢核）</h3>
-                            <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">💾 自動記憶</span>
-                        </div>
-                        <div class="space-y-3 text-sm text-slate-700">
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="check-supps" class="mt-1 w-4 h-4 rounded accent-emerald-600 shrink-0">
-                                <span><strong>保健品分裝藥盒</strong>（Q10、B 群、牛磺酸、左旋茶胺酸等，手機已存原瓶合照）</span>
-                            </label>
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="check-racegear" class="mt-1 w-4 h-4 rounded accent-emerald-600 shrink-0">
-                                <span><strong>跑馬裝備：</strong> 防磨擦凡士林、拋棄式輕便雨衣、運動帽、parkrun 短袖排汗衫、號碼布別針、替換乾鞋襪</span>
-                            </label>
-                            <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
-                                <input type="checkbox" data-check-id="check-bags" class="mt-1 w-4 h-4 rounded accent-emerald-600 shrink-0">
-                                <span>預備 <strong>1～2 個大型摺疊旅行袋</strong>（供 12/7 名古屋買爆時擴充托運件數，JAL 共可托運 6 件 / 138 kg）</span>
-                            </label>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 2. 交通票券分工與避雷提醒 -->
-                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
-                    <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-2">🚅 交通票券分工（含避雷提醒）</h3>
-                    <div class="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg text-sm text-amber-950">
-                        <strong>⚠️ 超重要避雷提醒：</strong> 近鐵 5 日券<strong>「不能」</strong>搭名古屋市營地下鐵！12/4 跑白鳥庭園、熱田神宮、德川園時，請刷 Suica / ICOCA 或買<strong>「名古屋地下鐵 24 小時券（¥760／人）」</strong>。
-                    </div>
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                            <div class="text-xs font-bold text-slate-500 mb-1">普通版 × 3 張</div>
-                            <div class="font-extrabold text-slate-900 text-sm mb-1">近鐵電車周遊券 5 日券</div>
-                            <p class="text-xs text-slate-600 leading-relaxed">
-                                <strong>效期：</strong>12/4 首次進站啟用 ➔ 12/8 連續 5 天。<br>
-                                <strong>範圍：</strong>名古屋 ⇄ 長島 ⇄ 松阪 ⇄ 伊勢市 ⇄ 五十鈴川 ⇄ 鳥羽（普通／急行）。
-                            </p>
-                        </div>
-                        <div class="bg-indigo-50 p-4 rounded-xl border border-indigo-200">
-                            <div class="text-xs font-bold text-indigo-700 mb-1">去程特急｜12/5 (六) 09:10–10:16</div>
-                            <div class="font-extrabold text-slate-900 text-sm mb-1">近鐵名古屋 ➔ 松阪</div>
-                            <p class="text-xs text-slate-700 space-y-1">
-                                <span class="block">預約號：<button onclick="copyRaw('A38129')" class="font-mono font-bold text-indigo-900 bg-white px-1.5 py-0.5 rounded border border-indigo-200 hover:bg-indigo-100">A38129 📋</button> (券號 3941-0626)</span>
-                                <span class="block">車種：<strong>Train 6915 Vistacar (雙層)</strong></span>
-                                <span class="block">座位：<strong>3號車・二樓・12A, 12B, 12C</strong></span>
-                                <span class="block text-slate-500 pt-1">※ 刷 5 日券進站直接入座，查票秀截圖。</span>
-                            </p>
-                        </div>
-                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
-                            <div class="text-xs font-bold text-slate-500 mb-1">回程特急｜12/7 (一)</div>
-                            <div class="font-extrabold text-slate-900 text-sm mb-1">鳥羽 (Toba) ➔ 近鐵名古屋</div>
-                            <p class="text-xs text-slate-600 leading-relaxed">
-                                <strong>預計發車：</strong>中午 12:30 ～ 13:15 左右。<br>
-                                <strong>車程：</strong>約 1 小時 35 分，吃完活龍蝦直達名古屋補眠！
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 3. 三間住宿與三井花園代收總控表 -->
-                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-4">
-                    <h3 class="font-extrabold text-slate-900 text-lg border-b border-slate-100 pb-2">🏨 三間住宿與三井花園代收清單（全數確認 ✅）</h3>
-                    <div class="space-y-4">
-                        <!-- 飯店 1 -->
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col md:flex-row gap-3 justify-between">
-                            <div class="md:w-1/3">
-                                <div class="flex flex-wrap items-center gap-2">
-                                    <span class="text-xs font-bold px-2 py-0.5 bg-slate-800 text-white rounded">12/3–12/5 (2 晚)</span>
-                                    <a href="https://www.google.com/maps/search/?api=1&query=くれ竹イン名古屋久屋大通" target="_blank" rel="noopener noreferrer" class="text-xs font-bold px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 rounded-full border border-blue-200 no-print">📍 Google 地圖</a>
-                                </div>
-                                <h4 class="font-extrabold text-slate-900 mt-1.5">名古屋久樂竹飯店久屋大通</h4>
-                                <p class="text-xs text-slate-500">Kuretake Inn Nagoya Hisayaodori</p>
-                            </div>
-                            <div class="md:w-2/3 text-xs md:text-sm text-slate-700 leading-relaxed">
-                                12/3 晚間入住先跟櫃檯拿 2 張<strong>「黑貓元払い（預付）」</strong>託運單；12/5 早上退房寄出 2 咖大箱（記得留收據）。
-                            </div>
-                        </div>
-                        <!-- 飯店 2 -->
-                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col md:flex-row gap-3 justify-between">
-                            <div class="md:w-1/3">
-                                <div class="flex flex-wrap items-center gap-2">
-                                    <span class="text-xs font-bold px-2 py-0.5 bg-indigo-700 text-white rounded">12/5–12/7 (2 晚)</span>
-                                    <a href="https://www.google.com/maps/search/?api=1&query=エースイン松阪" target="_blank" rel="noopener noreferrer" class="text-xs font-bold px-2 py-0.5 bg-blue-50 hover:bg-blue-100 text-blue-700 rounded-full border border-blue-200 no-print">📍 Google 地圖</a>
-                                </div>
-                                <h4 class="font-extrabold text-slate-900 mt-1.5">松阪 Ace Inn</h4>
-                                <p class="text-xs text-slate-500">Ace Inn Matsusaka</p>
-                            </div>
-                            <div class="md:w-2/3 text-xs md:text-sm text-slate-700 leading-relaxed">
-                                近鐵松阪站步行 <strong>1 分鐘</strong>；12/5 上午 10:25 先寄放輕裝背包，16:25 參拜完伊勢神宮回來 Check-in。
-                            </div>
-                        </div>
-                        <!-- 飯店 3 -->
-                        <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 flex flex-col md:flex-row gap-4 justify-between">
-                            <div class="md:w-1/3">
-                                <div class="flex flex-wrap items-center gap-2">
-                                    <span class="text-xs font-bold px-2 py-0.5 bg-emerald-700 text-white rounded">12/7–12/8 (1 晚)</span>
-                                    <a href="https://www.google.com/maps/search/?api=1&query=三井ガーデンホテル名古屋プレミア" target="_blank" rel="noopener noreferrer" class="text-xs font-bold px-2 py-0.5 bg-white hover:bg-blue-50 text-blue-700 rounded-full border border-blue-200 no-print">📍 Google 地圖</a>
-                                </div>
-                                <h4 class="font-extrabold text-slate-900 mt-1.5">三井花園飯店名古屋普米爾</h4>
-                                <p class="text-xs text-slate-600">Mitsui Garden Hotel Nagoya Premier</p>
-                                <p class="text-xs font-bold text-emerald-800 mt-2">Agoda 訂單：<button onclick="copyRaw('1803439155')" class="font-mono bg-white px-1.5 py-0.5 rounded border border-emerald-200 hover:bg-emerald-100">1803439155 📋</button></p>
-                                <p class="text-xs text-slate-500 mt-1">※ 18 樓大廳辦理入住</p>
-                            </div>
-                            <div class="md:w-2/3 text-xs md:text-sm text-slate-700 space-y-2">
-                                <p class="font-bold text-emerald-900">✅ 已獲飯店 ITO HIROKI 回信確認代收兩項：</p>
-                                <ul class="list-disc pl-5 space-y-1 text-xs md:text-sm">
-                                    <li><strong>TreFac 外套包裹：</strong> 單號 <button onclick="copyRaw('261202233739622800')" class="bg-white hover:bg-emerald-100 px-1.5 py-0.5 rounded font-mono font-bold border border-emerald-200">261202233739622800 📋</button>（已付清 ¥17,150，12/6 送達）。</li>
-                                    <li><strong>黑貓大行李箱 × 2：</strong> 12/5 寄出，12/7 送達。</li>
-                                </ul>
-                                <div class="bg-white p-3 rounded-lg border border-emerald-200 mt-2">
-                                    <div class="flex justify-between items-center mb-1">
-                                        <span class="text-xs font-bold text-slate-500">📦 黑貓託運單填寫範本（照抄即可）</span>
-                                        <button onclick="copyText('kuroneko-address')" class="text-xs px-2.5 py-1 bg-emerald-700 hover:bg-emerald-800 text-white rounded font-bold transition no-print">📋 複製地址</button>
+                <!-- ⛩️ 12/5 伊勢神宮參拜「零繞路」必喝兩站 -->
+                <div class="space-y-3">
+                    <h3 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">⛩️ 加碼推薦：12/5 (六) 伊勢神宮參拜「零繞路」必喝兩站</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-xl border-t-4 border-sky-600 shadow-sm space-y-2">
+                            <div class="flex justify-between items-start gap-2">
+                                <label class="check-item flex items-start gap-2 cursor-pointer select-none">
+                                    <input type="checkbox" data-check-id="sake-hakutaka" class="mt-1 w-4 h-4 accent-sky-600 shrink-0">
+                                    <div>
+                                        <span class="font-extrabold text-slate-900 text-base">1. 白鷹三宅商店</span>
+                                        <div class="text-xs text-slate-500">おはらい町內｜10:00–17:00</div>
                                     </div>
-                                    <div id="kuroneko-address" class="text-xs font-mono text-slate-800 leading-relaxed">〒450-0002 愛知県名古屋市中村区名駅 4-11-27<br>三井ガーデンホテル名古屋プレミア フロント気付<br>12/7宿泊 / Lee Kuowei（指定配達日：12月7日）</div>
-                                </div>
+                                </label>
+                                <a href="https://www.google.com/maps/search/?api=1&query=白鷹三宅商店+伊勢" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center px-2.5 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a>
                             </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- TAB 3: RACE DAY (12/6 伊勢半馬作戰中心)      -->
-        <!-- ========================================== -->
-        <div id="race-day" class="tab-content">
-            <div class="p-5 md:p-8 space-y-6 bg-rose-50/40">
-                <div class="bg-gradient-to-r from-rose-700 via-red-700 to-slate-900 text-white p-6 rounded-xl shadow-lg flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
-                    <div>
-                        <div class="text-xs font-bold text-rose-200 uppercase tracking-wider">2026/12/6 (日) 09:00 START · 🌧️ 曇一時雨 11–20°C</div>
-                        <h2 class="text-2xl md:text-3xl font-extrabold mt-1">🔥 野口みずき杯・伊勢半馬作戰中心</h2>
-                        <p class="text-rose-100 text-sm mt-1 flex flex-wrap items-center gap-2">
-                            <span>主會場：三重縣營 Sun Arena ｜ 距離：21.0975K</span>
-                            <a href="https://www.google.com/maps/search/?api=1&query=三重県営サンアリーナ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-0.5 bg-white/20 hover:bg-white/30 text-white text-xs rounded-full font-bold no-print">📍 Sun Arena 地圖</a>
-                        </p>
-                    </div>
-                    <button onclick="copyRaw('E00090306790')" class="bg-white/15 hover:bg-white/25 active:scale-95 backdrop-blur-sm border border-white/25 px-5 py-3 rounded-xl text-center shrink-0 w-full md:w-auto transition cursor-pointer">
-                        <div class="text-xs text-rose-200">報到編號 (點擊複製・配護照正本)</div>
-                        <div class="text-xl font-mono font-black tracking-wider text-white mt-0.5">E00090306790 📋</div>
-                    </button>
-                </div>
-
-                <!-- 雙軸平行時間表 -->
-                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                    <!-- 跑者時間軸 -->
-                    <div class="bg-white p-6 rounded-xl border-t-4 border-rose-600 shadow-sm space-y-4">
-                        <h3 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">🏃‍♂️ 跑者精準作戰軸</h3>
-                        <ul class="space-y-3 text-sm">
-                            <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">05:45</span>
-                                <span>起床換跑馬全套裝備（大腿內側、腋下、胸口抹<strong>凡士林</strong>防雨戰濕衣磨擦；外層套拋棄式雨衣），下樓旁 7-11 買早餐。</span>
-                            </li>
-                            <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">06:15</span>
-                                <span>吃好消化碳水早餐（白飯飯糰 1–2 個＋香蕉或吐司）＋ <strong>💊 還原型 Q10 (100mg) ＋ 活性 B 群各 1 顆</strong>。</span>
-                            </li>
-                            <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">06:31</span>
-                                <span>松阪站刷近鐵 5 日券搭<strong>近鐵普通車（往鳥羽）</strong> ➔ 07:01 抵「五十鈴川站」➔ 07:10 搭大會免費接駁巴。</span>
-                            </li>
-                            <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">07:30</span>
-                                <span>抵 Sun Arena 2 樓：憑<strong>護照正本＋E00090306790</strong> 領號碼布晶片 ➔ 別號碼布 ➔ 寄物 ➔ 室內動態暖身。</span>
-                            </li>
-                            <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">08:00</span>
-                                <span><strong>💊 起跑前 60 分鐘配 250ml 水吞「牛磺酸 1000mg × 1–2 顆」</strong>（防抽筋；瓜氨酸粉一併喝完）➔ 最後排隊上廁所。</span>
-                            </li>
-                            <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">08:40</span>
-                                <span>進入起跑分區（雨衣穿到鳴槍前 2 分鐘再脫掉丟回收箱，維持核心體溫）。</span>
-                            </li>
-                            <li class="flex gap-3">
-                                <span class="font-mono font-bold text-rose-600 w-16 shrink-0">09:00</span>
-                                <span class="font-bold text-rose-800">🏁 START！注意路面白色標線與人孔蓋防滑；即使下雨也請每 5K 正常補水與電解質！</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- 爸媽平行軸 + 完賽後 -->
-                    <div class="space-y-6">
-                        <div class="bg-white p-6 rounded-xl border-t-4 border-sky-500 shadow-sm space-y-4">
-                            <h3 class="font-extrabold text-slate-900 text-lg flex items-center gap-2">👨‍👩‍👦 爸媽輕鬆平行軸（睡飽再出發！）</h3>
-                            <ul class="space-y-3 text-sm">
-                                <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                    <span class="font-mono font-bold text-sky-600 w-20 shrink-0">08:00–09:00</span>
-                                    <span>在松阪 Ace Inn 睡到自然醒、悠閒吃早餐。</span>
-                                </li>
-                                <li class="flex gap-3 border-b border-slate-100 pb-2.5">
-                                    <span class="font-mono font-bold text-sky-600 w-20 shrink-0">09:30–10:00</span>
-                                    <span>步行 1 分鐘到松阪站，刷近鐵 5 日券搭急行／普通至「五十鈴川站」（約 25 分鐘）。</span>
-                                </li>
-                                <li class="flex gap-3">
-                                    <span class="font-mono font-bold text-sky-600 w-20 shrink-0">10:15–10:35</span>
-                                    <span>搭大會免費接駁巴抵 Sun Arena，在室內看台休息等您衝線！</span>
-                                </li>
-                            </ul>
+                            <p class="text-xs md:text-sm text-slate-600 leading-relaxed">全日本唯一獲選為伊勢神宮「御料酒（獻給神明的酒）」的<strong>「白鷹」</strong>！店內吧台可直接站著點一杯「御料酒」配鹽味下酒小菜（鹽昆布等），參拜完喝一杯超有儀式感！</p>
                         </div>
 
-                        <div class="bg-white p-6 rounded-xl border-t-4 border-emerald-500 shadow-sm space-y-3">
-                            <h3 class="font-extrabold text-slate-900 text-lg">🎉 完賽黃金修復 ＆ 溫泉慶功</h3>
-                            <ul class="space-y-2 text-sm text-slate-700">
-                                <li><strong>11:10–11:45 衝線領牌：</strong> 立刻套乾外套防吹風！吃豆漿／飯糰／香蕉補肝醣（若有帶 <strong>NAC</strong> 此時隨餐吃）。</li>
-                                <li><strong>12:15–13:45 みたすの湯：</strong> 搭免費接駁車泡碳酸泉＋桑拿，洗去雨水與乳酸。</li>
-                                <li><strong>14:30–16:45 鳥羽水族館：</strong> 全室內無障礙看儒艮與海獺秀（秀近鐵 5 日券打折）。</li>
-                                <li><strong>18:30 / 19:00 松阪牛慶功宴：</strong> A5 松阪牛＋三重地酒「作」或「而今」！</li>
-                            </ul>
+                        <div class="bg-white p-5 rounded-xl border-t-4 border-emerald-600 shadow-sm space-y-2">
+                            <div class="flex justify-between items-start gap-2">
+                                <label class="check-item flex items-start gap-2 cursor-pointer select-none">
+                                    <input type="checkbox" data-check-id="sake-iseman" class="mt-1 w-4 h-4 accent-emerald-600 shrink-0">
+                                    <div>
+                                        <span class="font-extrabold text-slate-900 text-base">2. Iseman（伊勢萬 內宮前酒造場）</span>
+                                        <div class="text-xs text-slate-500">托福橫丁內｜週六 09:30–17:30</div>
+                                    </div>
+                                </label>
+                                <a href="https://www.google.com/maps/search/?api=1&query=伊勢萬+内宮前酒造場" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center px-2.5 py-1 bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs rounded-full border border-blue-200 font-bold no-print">📍地圖</a>
+                            </div>
+                            <p class="text-xs md:text-sm text-slate-600 leading-relaxed">伊勢市內唯一酒造！門口吧台每日提供剛榨好的季節限定<strong>「おかげさま（Okagesama）しぼりたて生原酒」</strong>小杯現飲；喝喜歡建議直接買一瓶小瓶裝，帶回松阪留到 <strong>12/6 跑完半馬慶功喝！</strong></p>
                         </div>
                     </div>
                 </div>
 
-                <!-- 賽前裝備檢核清單 -->
-                <div class="bg-slate-900 text-slate-100 p-6 rounded-xl shadow-sm">
-                    <div class="flex flex-wrap justify-between items-center gap-2 mb-4">
-                        <h3 class="font-bold text-amber-400 text-lg">📋 12/5 晚間 20:30 桌面總點檢（點擊打勾・自動記憶）</h3>
-                        <span class="text-xs text-slate-400">缺一不可！</span>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-sm">
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-passport" class="w-4 h-4 accent-amber-400"><span>護照正本（裝夾鏈袋防水）</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-bib" class="w-4 h-4 accent-amber-400"><span>報到號 E00090306790 截圖</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-shirt" class="w-4 h-4 accent-amber-400"><span>parkrun 短袖排汗衫＋別針</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-wear" class="w-4 h-4 accent-amber-400"><span>跑步短褲、運動帽、太陽眼鏡</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-rain" class="w-4 h-4 accent-amber-400"><span>拋棄式輕便雨衣＋凡士林</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-watch" class="w-4 h-4 accent-amber-400"><span>GPS 運動手錶（確認 100% 電）</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-bag" class="w-4 h-4 accent-amber-400"><span>寄物袋：全套乾衣、乾鞋襪、毛巾</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-supp1" class="w-4 h-4 accent-amber-400"><span>06:15 早餐用：Q10 + B 群</span></label>
-                        <label class="check-item flex items-center gap-2 cursor-pointer select-none"><input type="checkbox" data-check-id="race-supp2" class="w-4 h-4 accent-amber-400"><span>08:00 賽前用：牛磺酸 (+瓜氨酸)</span></label>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- TAB 4: SUPPLEMENTS (附錄 A：保健補給總表)     -->
-        <!-- ========================================== -->
-        <div id="supplements" class="tab-content">
-            <div class="p-5 md:p-8 space-y-6 bg-emerald-50/40">
-                <div class="bg-gradient-to-r from-emerald-700 to-teal-900 text-white p-6 rounded-xl shadow-lg">
-                    <h2 class="text-2xl font-extrabold mb-1">💊 附錄 A：6 天保健補給品服用總表</h2>
-                    <p class="text-emerald-100 text-sm">精準控管賽前能量、深層睡眠、防抽筋與完賽修復！（海關備查：手機已存原瓶合照）</p>
+                <!-- ⚠️ 跑馬人的微醺鐵律提醒 -->
+                <div class="bg-slate-900 text-slate-100 p-5 rounded-xl shadow-sm border-l-4 border-rose-500">
+                    <h3 class="font-extrabold text-rose-400 text-base mb-2.5">⚠️ 跑馬人的微醺鐵律提醒</h3>
+                    <ul class="text-xs md:text-sm text-slate-200 space-y-2 leading-relaxed">
+                        <li><strong class="text-amber-300">12/4 (五)：</strong> 距離半馬還有 2 天，可以在 <strong>中日大樓 5F 福島地酒展</strong> 開心品飲！</li>
+                        <li><strong class="text-rose-300">12/5 (六)：</strong> 隔天一早 09:00 要跑 21K 伊勢半馬，在伊勢神宮老街（白鷹／伊勢萬）<strong>淺嚐 1～2 小杯體驗風味、補充足夠水分</strong>即可，晚上早睡保戰力！</li>
+                        <li><strong class="text-emerald-300">12/6 (日) 晚間 ＆ 12/7 (一)：</strong> 完賽解禁！松阪牛配三重地酒（作／而今）＋ 12/7 高島屋 B2 藏元試飲掃貨，一次喝個過癮！</li>
+                    </ul>
                 </div>
 
+                <!-- 四大必追夢幻地酒 -->
+                <h3 class="font-extrabold text-slate-900 text-lg pt-2">👑 三重／愛知四大必追夢幻地酒（可打勾記錄）</h3>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div class="bg-white p-5 rounded-xl border-l-4 border-rose-600 shadow-sm">
                         <div class="flex justify-between items-center mb-1.5">
