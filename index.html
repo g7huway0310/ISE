@@ -95,6 +95,10 @@
             <button onclick="switchTab('supplements')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-emerald-700" data-target="supplements">💊 保健補給總表</button>
             <button onclick="switchTab('shopping-rules')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-amber-700" data-target="shopping-rules">🛍️ 名古屋掃貨 & 避雷</button>
             <button onclick="switchTab('jp-cards')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-violet-700" data-target="jp-cards">🗣️ 日文手指溝通卡</button>
+            <button onclick="switchTab('taxi-sos')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-sky-700" data-target="taxi-sos">🚕 計程車 & 緊急聯絡</button>
+            <button onclick="switchTab('pace-radar')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-pink-700" data-target="pace-radar">⏱️ 配速 & 接人雷達</button>
+            <button onclick="switchTab('sake-gourmet')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-purple-700" data-target="sake-gourmet">🍶 清酒 & 美食圖鑑</button>
+            <button onclick="switchTab('wishlist-budget')" class="tab-btn px-4 py-3 font-bold text-sm transition-all whitespace-nowrap border-b-2 rounded-t-lg border-transparent text-slate-500 hover:text-teal-700" data-target="wishlist-budget">📝 願望清單 & 記帳</button>
         </div>
     </div>
 
@@ -793,6 +797,325 @@
             </div>
         </div>
 
+        <!-- ========================================== -->
+        <!-- TAB 7: TAXI & SOS (計程車大字地址卡 & 緊急聯絡) -->
+        <!-- ========================================== -->
+        <div id="taxi-sos" class="tab-content">
+            <div class="p-5 md:p-8 space-y-8 bg-sky-50/40">
+                <div class="bg-gradient-to-r from-sky-700 to-slate-900 text-white p-6 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-extrabold mb-1">🚕 計程車特大字地址卡 ＆ 緊急救援一鍵撥號</h2>
+                    <p class="text-sky-100 text-sm">帶爸媽搭計程車直接把手機秀給司機看免溝通！下方附日本與台灣銀行 24 小時急難專線。</p>
+                </div>
+
+                <!-- 計程車司機專用特大字卡 -->
+                <div class="space-y-4">
+                    <h3 class="font-extrabold text-slate-900 text-lg">🚖 上車直接秀給司機看（ここまでお願いします）</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-slate-800 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 bg-slate-800 text-white rounded-full">Day 1｜名古屋站 ➔ 飯店</span>
+                                <a href="tel:0529621311" class="text-xs font-mono font-bold text-sky-700 underline">📞 052-962-1311</a>
+                            </div>
+                            <div class="text-xl md:text-2xl font-black text-slate-900 leading-snug">くれたけイン名古屋久屋大通</div>
+                            <div class="text-sm font-mono font-bold text-slate-600 mt-1">〒461-0001 愛知県名古屋市東区泉 1-12-32</div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-amber-600 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 bg-amber-600 text-white rounded-full">Day 2｜白鳥庭園 ➔ 鰻魚飯</span>
+                                <a href="tel:0526825598" class="text-xs font-mono font-bold text-sky-700 underline">📞 052-682-5598</a>
+                            </div>
+                            <div class="text-xl md:text-2xl font-black text-slate-900 leading-snug">あつた蓬莱軒 神宮店</div>
+                            <div class="text-sm font-mono font-bold text-slate-600 mt-1">〒456-0031 愛知県名古屋市熱田区神宮 2-10-26</div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-red-600 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 bg-red-600 text-white rounded-full">Day 2｜熱田神宮 ➔ 賞楓</span>
+                                <a href="tel:0529358988" class="text-xs font-mono font-bold text-sky-700 underline">📞 052-935-8988</a>
+                            </div>
+                            <div class="text-xl md:text-2xl font-black text-slate-900 leading-snug">徳川園（正面入口）</div>
+                            <div class="text-sm font-mono font-bold text-slate-600 mt-1">〒461-0023 愛知県名古屋市東区徳川町 1001</div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-indigo-600 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 bg-indigo-600 text-white rounded-full">Day 3–4｜松阪住宿</span>
+                                <a href="tel:0598252311" class="text-xs font-mono font-bold text-sky-700 underline">📞 0598-25-2311</a>
+                            </div>
+                            <div class="text-xl md:text-2xl font-black text-slate-900 leading-snug">エースイン・松阪</div>
+                            <div class="text-sm font-mono font-bold text-slate-600 mt-1">〒515-0017 三重県松阪市京町 516-1</div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-cyan-600 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 bg-cyan-700 text-white rounded-full">Day 4｜みたすの湯 ➔ 轉近鐵</span>
+                                <span class="text-xs font-bold text-slate-500">約 5 分鐘</span>
+                            </div>
+                            <div class="text-xl md:text-2xl font-black text-slate-900 leading-snug">伊勢市駅（近鉄・JR 南口）</div>
+                            <div class="text-sm font-mono font-bold text-slate-600 mt-1">三重県伊勢市吹上 1-1-4</div>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border-l-4 border-emerald-600 shadow-sm">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold px-2.5 py-0.5 bg-emerald-700 text-white rounded-full">Day 5–6｜名古屋最終晚飯店</span>
+                                <span class="text-xs font-bold text-emerald-700">18F 大廳</span>
+                            </div>
+                            <div class="text-xl md:text-2xl font-black text-slate-900 leading-snug">三井ガーデンホテル名古屋プレミア</div>
+                            <div class="text-sm font-mono font-bold text-slate-600 mt-1">〒450-0002 愛知県名古屋市中村区名駅 4-11-27</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 緊急聯絡一鍵撥號 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-rose-200 space-y-4">
+                    <h3 class="font-extrabold text-rose-800 text-lg border-b border-rose-100 pb-2">🚨 緊急救援 ＆ 信用卡海外掛失（點擊即可撥號）</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                        <a href="tel:110" class="p-4 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 transition flex items-center justify-between">
+                            <div><div class="text-xs font-bold text-rose-700">日本報警</div><div class="text-xl font-mono font-black text-rose-900">110</div></div>
+                            <span class="text-2xl">🚓</span>
+                        </a>
+                        <a href="tel:119" class="p-4 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 transition flex items-center justify-between">
+                            <div><div class="text-xs font-bold text-rose-700">日本救護車 / 火警</div><div class="text-xl font-mono font-black text-rose-900">119</div></div>
+                            <span class="text-2xl">🚑</span>
+                        </a>
+                        <a href="tel:+819087944568" class="p-4 rounded-xl bg-amber-50 hover:bg-amber-100 border border-amber-200 transition flex items-center justify-between">
+                            <div><div class="text-xs font-bold text-amber-800">駐大阪辦事處 24H 急難救助</div><div class="text-base font-mono font-black text-amber-950">090-8794-4568</div><div class="text-[11px] text-amber-700">轄區含愛知縣、三重縣</div></div>
+                            <span class="text-2xl">🇹🇼</span>
+                        </a>
+                        <a href="tel:+886223830100" class="p-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition flex items-center justify-between">
+                            <div><div class="text-xs font-bold text-emerald-800">國泰世華 24H 信用卡掛失</div><div class="text-base font-mono font-black text-emerald-950">+886-2-2383-0100</div><div class="text-[11px] text-emerald-700">CUBE 卡海外緊急支援</div></div>
+                            <span class="text-2xl">💳</span>
+                        </a>
+                        <a href="tel:+886227458080" class="p-4 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 transition flex items-center justify-between">
+                            <div><div class="text-xs font-bold text-sky-800">中國信託 24H 掛失（按 0）</div><div class="text-base font-mono font-black text-sky-950">+886-2-2745-8080</div><div class="text-[11px] text-sky-700">uniopen 卡客服</div></div>
+                            <span class="text-2xl">🏦</span>
+                        </a>
+                        <a href="tel:+815038162787" class="p-4 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 transition flex items-center justify-between">
+                            <div><div class="text-xs font-bold text-slate-600">日本觀光局 24H 中文熱線</div><div class="text-base font-mono font-black text-slate-900">050-3816-2787</div><div class="text-[11px] text-slate-500">醫療翻譯與旅遊協助</div></div>
+                            <span class="text-2xl">☎️</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- TAB 8: PACE RADAR (半馬配速試算 & 爸媽接人雷達) -->
+        <!-- ========================================== -->
+        <div id="pace-radar" class="tab-content">
+            <div class="p-5 md:p-8 space-y-6 bg-pink-50/40">
+                <div class="bg-gradient-to-r from-pink-700 via-rose-700 to-slate-900 text-white p-6 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-extrabold mb-1">⏱️ 半馬配速試算 ＆ 👨‍👩‍👦 爸媽終點接人雷達</h2>
+                    <p class="text-pink-100 text-sm">09:00 準時鳴槍起跑！設定你的目標完賽時間，即時算出每 5K 通過時刻與爸媽在 Sun Arena 該舉起手機錄影的時間。</p>
+                </div>
+
+                <!-- 互動控制區 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-pink-200 space-y-5">
+                    <div class="flex flex-col md:flex-row gap-4 items-start md:items-end justify-between">
+                        <div class="w-full md:w-auto">
+                            <label class="block text-xs font-bold text-slate-500 mb-2">快速切換目標完賽時間（21.0975K）</label>
+                            <div class="flex flex-wrap gap-2">
+                                <button onclick="setTargetTime(1,40)" class="px-3 py-1.5 bg-slate-100 hover:bg-pink-100 text-slate-800 rounded-lg text-xs font-mono font-bold transition">1:40 (破PB)</button>
+                                <button onclick="setTargetTime(1,45)" class="px-3 py-1.5 bg-slate-100 hover:bg-pink-100 text-slate-800 rounded-lg text-xs font-mono font-bold transition">1:45</button>
+                                <button onclick="setTargetTime(1,50)" class="px-3 py-1.5 bg-slate-100 hover:bg-pink-100 text-slate-800 rounded-lg text-xs font-mono font-bold transition">1:50</button>
+                                <button onclick="setTargetTime(1,55)" class="px-3 py-1.5 bg-slate-100 hover:bg-pink-100 text-slate-800 rounded-lg text-xs font-mono font-bold transition">1:55</button>
+                                <button onclick="setTargetTime(2,00)" class="px-3 py-1.5 bg-pink-600 hover:bg-pink-700 text-white rounded-lg text-xs font-mono font-bold transition">2:00 (Sub 2)</button>
+                                <button onclick="setTargetTime(2,10)" class="px-3 py-1.5 bg-slate-100 hover:bg-pink-100 text-slate-800 rounded-lg text-xs font-mono font-bold transition">2:10 (順跑)</button>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-2 bg-pink-50 p-3 rounded-xl border border-pink-200 w-full md:w-auto justify-center">
+                            <span class="text-xs font-bold text-pink-900">自訂目標：</span>
+                            <input id="pace-hr" type="number" min="1" max="3" value="2" oninput="calcPaceRadar()" class="w-14 text-center font-mono font-black text-lg bg-white border border-pink-300 rounded-lg py-1">
+                            <span class="font-bold text-slate-600">時</span>
+                            <input id="pace-min" type="number" min="0" max="59" value="0" oninput="calcPaceRadar()" class="w-16 text-center font-mono font-black text-lg bg-white border border-pink-300 rounded-lg py-1">
+                            <span class="font-bold text-slate-600">分</span>
+                        </div>
+                    </div>
+
+                    <!-- 核心數據結果卡片 -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                        <div class="bg-slate-900 text-white p-5 rounded-xl text-center">
+                            <div class="text-xs text-slate-400 font-bold">平均目標配速</div>
+                            <div id="radar-pace" class="text-3xl font-mono font-black text-amber-400 mt-1">5:41 /km</div>
+                            <div class="text-[11px] text-slate-400 mt-1">均速穩跑，前 5K 勿爆衝</div>
+                        </div>
+                        <div class="bg-rose-600 text-white p-5 rounded-xl text-center shadow-md">
+                            <div class="text-xs text-rose-100 font-bold">🏁 預計衝線精準時刻</div>
+                            <div id="radar-finish-clock" class="text-3xl font-mono font-black mt-1">11:00</div>
+                            <div class="text-[11px] text-rose-100 mt-1">以 09:00 鳴槍起跑推算</div>
+                        </div>
+                        <div class="bg-sky-50 border-2 border-sky-300 p-5 rounded-xl text-center">
+                            <div class="text-xs text-sky-800 font-bold">📸 爸媽舉起手機錄影建議</div>
+                            <div id="radar-parents-window" class="text-2xl font-mono font-black text-sky-900 mt-1">10:52 – 11:05</div>
+                            <div class="text-[11px] text-sky-700 mt-1">10:35 抵 Sun Arena 看台剛剛好！</div>
+                        </div>
+                    </div>
+
+                    <!-- 每 5K 分段通過時刻表 -->
+                    <div>
+                        <h3 class="font-extrabold text-slate-800 text-sm mb-3">📍 分段配速與補水時刻表（起跑 09:00）</h3>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-sm text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-100 text-slate-600 text-xs">
+                                        <th class="p-3 rounded-tl-lg">距離里程</th>
+                                        <th class="p-3">累計用時</th>
+                                        <th class="p-3">手錶實際時刻</th>
+                                        <th class="p-3 rounded-tr-lg">實戰提醒</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="radar-splits-body" class="divide-y divide-slate-100 font-medium">
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- TAB 9: SAKE & GOURMET (清酒 & 美食點餐圖鑑)   -->
+        <!-- ========================================== -->
+        <div id="sake-gourmet" class="tab-content">
+            <div class="p-5 md:p-8 space-y-6 bg-purple-50/40">
+                <div class="bg-gradient-to-r from-purple-800 via-indigo-900 to-slate-900 text-white p-6 rounded-xl shadow-lg">
+                    <h2 class="text-2xl font-extrabold mb-1">🍶 三重／愛知必喝清酒 ＆ 美食點餐圖鑑</h2>
+                    <p class="text-purple-100 text-sm">12/6 松阪牛慶功、12/7 鳥羽活龍蝦＆高島屋 B2 爆買清酒專用清單（點擊可打勾記錄！）。</p>
+                </div>
+
+                <!-- 四大必追夢幻地酒 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white p-5 rounded-xl border-t-4 border-purple-600 shadow-sm">
+                        <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" data-check-id="sake-zaku" class="mt-1 w-4 h-4 accent-purple-600 shrink-0">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-extrabold text-slate-900 text-base">作（ZAKU）｜清水清三郎商店</span>
+                                    <span class="text-[11px] font-bold px-2 py-0.5 bg-purple-100 text-purple-800 rounded-full">三重・鈴鹿</span>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">伊勢志摩高峰會乾杯酒！果香華麗透明感極強。推薦追<strong>「惠乃智」「雅乃智 中取り」「槐山一滴水」</strong>，松阪居酒屋＆高島屋 B2 必看。</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-xl border-t-4 border-rose-600 shadow-sm">
+                        <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" data-check-id="sake-jikon" class="mt-1 w-4 h-4 accent-rose-600 shrink-0">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-extrabold text-slate-900 text-base">而今（JIKON）｜木屋正酒造</span>
+                                    <span class="text-[11px] font-bold px-2 py-0.5 bg-rose-100 text-rose-800 rounded-full">三重・名張</span>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">日本清酒界頂級神酒之一！酸甜平衡如新鮮果汁、尾韻乾淨俐落。單瓶極難買，<strong>12/6 晚間在松阪居酒屋看到單杯必點！</strong></p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-xl border-t-4 border-amber-500 shadow-sm">
+                        <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" data-check-id="sake-kuheiji" class="mt-1 w-4 h-4 accent-amber-600 shrink-0">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-extrabold text-slate-900 text-base">醸し人九平次｜萬乘釀造</span>
+                                    <span class="text-[11px] font-bold px-2 py-0.5 bg-amber-100 text-amber-900 rounded-full">愛知・名古屋</span>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">法國米其林三星愛用的名古屋之光！帶白葡萄酒般優雅酸度與微氣泡感。推薦<strong>「Eau du Désir」「別誂」</strong>，高島屋 B2 貨最齊。</p>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-xl border-t-4 border-indigo-600 shadow-sm">
+                        <label class="check-item flex items-start gap-2.5 cursor-pointer select-none">
+                            <input type="checkbox" data-check-id="sake-horaisen" class="mt-1 w-4 h-4 accent-indigo-600 shrink-0">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-extrabold text-slate-900 text-base">蓬萊泉（空・美・可）｜關谷釀造</span>
+                                    <span class="text-[11px] font-bold px-2 py-0.5 bg-indigo-100 text-indigo-800 rounded-full">愛知・設樂</span>
+                                </div>
+                                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">愛知縣頂級代表作，旨味圓潤細緻！若在高島屋 B2 巧遇<strong>「純米大吟釀 空」</strong>或<strong>「美」</strong>，完全不用猶豫直接帶走！</p>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 美食點餐實戰對照 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-3">
+                        <h3 class="font-extrabold text-red-800 text-base border-b border-slate-100 pb-2">🥩 12/6 松阪牛必點部位對照</h3>
+                        <ul class="text-sm space-y-2 text-slate-700">
+                            <li class="flex justify-between"><span><strong>特選ロース</strong> (特選沙朗/肋眼)</span><span class="text-xs text-slate-500">油花最夢幻入口即化</span></li>
+                            <li class="flex justify-between"><span><strong>特選カルビ</strong> (特選牛五花)</span><span class="text-xs text-slate-500">香氣濃郁配白飯無敵</span></li>
+                            <li class="flex justify-between"><span><strong>ヒレ / シャトーブリアン</strong> (菲力)</span><span class="text-xs text-slate-500">最嫩不油，爸媽最愛！</span></li>
+                            <li class="flex justify-between"><span><strong>赤身 / モモ</strong> (瘦肉/腿肉)</span><span class="text-xs text-slate-500">半馬後補蛋白質超讚</span></li>
+                            <li class="flex justify-between"><span><strong>すき焼き</strong> (壽喜燒)</span><span class="text-xs text-slate-500">記得秀手指卡 #4 要椅子席</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 space-y-3">
+                        <h3 class="font-extrabold text-orange-800 text-base border-b border-slate-100 pb-2">🦞 12/7 鳥羽一番街 活龍蝦點餐密技</h3>
+                        <ul class="text-sm space-y-2 text-slate-700">
+                            <li class="flex justify-between"><span><strong>伊勢えびのお造り</strong></span><span class="text-xs text-slate-500">現撈活伊勢龍蝦生魚片</span></li>
+                            <li class="flex justify-between"><span><strong>頭は味噌汁にしてください</strong></span><span class="text-xs text-slate-500">蝦頭請幫我們煮味噌湯</span></li>
+                            <li class="flex justify-between"><span><strong>焼きアワビ / 踊り焼き</strong></span><span class="text-xs text-slate-500">現烤活鮑魚</span></li>
+                            <li class="flex justify-between"><span><strong>焼き大あさり</strong></span><span class="text-xs text-slate-500">鳥羽名物炭烤大蛤蜊</span></li>
+                            <li class="flex justify-between"><span><strong>うに・いくら丼</strong></span><span class="text-xs text-slate-500">海膽鮭魚卵蓋飯</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- TAB 10: WISHLIST & BUDGET (願望清單 & 隨手記帳) -->
+        <!-- ========================================== -->
+        <div id="wishlist-budget" class="tab-content">
+            <div class="p-5 md:p-8 space-y-6 bg-teal-50/40">
+                <div class="bg-gradient-to-r from-teal-700 to-slate-900 text-white p-6 rounded-xl shadow-lg flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h2 class="text-2xl font-extrabold mb-1">📝 採購願望清單 ＆ 隨手記帳本</h2>
+                        <p class="text-teal-100 text-sm">資料自動儲存在本機手機裡，同步套用「掃貨分頁」的日幣匯率自動換算台幣總額！</p>
+                    </div>
+                    <div class="bg-white/15 border border-white/25 rounded-xl px-4 py-2.5 text-right shrink-0 w-full sm:w-auto">
+                        <div class="text-xs text-teal-100">已購買 / 累計花費</div>
+                        <div id="expense-total-jpy" class="text-xl font-mono font-black text-white">¥ 0</div>
+                        <div id="expense-total-twd" class="text-xs font-mono font-bold text-amber-300">≈ NT$ 0</div>
+                    </div>
+                </div>
+
+                <!-- 新增項目表單 -->
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-teal-200 no-print">
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-3">
+                        <input id="wish-name" type="text" placeholder="品項（例：合利他命 EX、作 清酒、松阪牛）"
+                               class="sm:col-span-5 px-3.5 py-2.5 text-sm border border-slate-300 rounded-lg focus:border-teal-600 focus:outline-none">
+                        <select id="wish-cat" class="sm:col-span-3 px-3 py-2.5 text-sm border border-slate-300 rounded-lg bg-white focus:border-teal-600 focus:outline-none">
+                            <option value="🍶 清酒伴手禮">🍶 清酒伴手禮</option>
+                            <option value="💊 藥妝電器">💊 藥妝電器</option>
+                            <option value="🍽️ 餐飲美食">🍽️ 餐飲美食</option>
+                            <option value="🚕 交通門票">🚕 交通門票</option>
+                            <option value="👕 服飾其他">👕 服飾其他</option>
+                        </select>
+                        <input id="wish-jpy" type="number" inputmode="numeric" placeholder="金額 (日幣 ¥)"
+                               onkeydown="if(event.key==='Enter') addWishItem()"
+                               class="sm:col-span-2 px-3.5 py-2.5 text-sm font-mono border border-slate-300 rounded-lg focus:border-teal-600 focus:outline-none">
+                        <button onclick="addWishItem()" class="sm:col-span-2 py-2.5 bg-teal-700 hover:bg-teal-800 active:scale-95 text-white text-sm font-bold rounded-lg shadow transition">
+                            ➕ 加入清單
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 清單顯示區 -->
+                <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-center mb-3 border-b border-slate-100 pb-2">
+                        <h3 class="font-extrabold text-slate-800 text-base">📋 我的清單（打勾代表已買／已付，會計入上方總花費）</h3>
+                        <button onclick="resetDefaultWishlist()" class="text-xs text-slate-400 hover:text-rose-600 font-bold transition no-print">重置預設清單</button>
+                    </div>
+                    <div id="wishlist-container" class="divide-y divide-slate-100"></div>
+                </div>
+            </div>
+        </div>
+
     </div>
 
     <script>
@@ -858,7 +1181,11 @@
             'race-day': 'text-rose-800 border-rose-700 bg-rose-50',
             'supplements': 'text-emerald-800 border-emerald-700 bg-emerald-50',
             'shopping-rules': 'text-amber-800 border-amber-700 bg-amber-50',
-            'jp-cards': 'text-violet-800 border-violet-700 bg-violet-50'
+            'jp-cards': 'text-violet-800 border-violet-700 bg-violet-50',
+            'taxi-sos': 'text-sky-800 border-sky-700 bg-sky-50',
+            'pace-radar': 'text-pink-800 border-pink-700 bg-pink-50',
+            'sake-gourmet': 'text-purple-800 border-purple-700 bg-purple-50',
+            'wishlist-budget': 'text-teal-800 border-teal-700 bg-teal-50'
         };
 
         function switchTab(tabId) {
@@ -942,6 +1269,171 @@
             if (elTfJpy) elTfJpy.textContent = `¥ ${taxFreeJpy.toLocaleString()}`;
             if (elTfTwd) elTfTwd.textContent = `NT$ ${taxFreeTwd.toLocaleString()}`;
             if (elCube) elCube.textContent = `NT$ ${cubeTwd.toLocaleString()}`;
+            renderWishlist();
+        }
+
+        // ==========================================
+        // ⏱️ 6. 半馬配速試算 & 爸媽接人雷達
+        // ==========================================
+        function setTargetTime(hr, min) {
+            const hrEl = document.getElementById('pace-hr');
+            const minEl = document.getElementById('pace-min');
+            if (hrEl) hrEl.value = hr;
+            if (minEl) minEl.value = min;
+            calcPaceRadar();
+        }
+
+        function formatClock(startMinutes, addSeconds) {
+            const totalMins = Math.round(startMinutes + addSeconds / 60);
+            const h = Math.floor(totalMins / 60) % 24;
+            const m = totalMins % 60;
+            return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}`;
+        }
+
+        function formatElapsed(sec) {
+            const h = Math.floor(sec / 3600);
+            const m = Math.floor((sec % 3600) / 60);
+            const s = Math.round(sec % 60);
+            return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+        }
+
+        function calcPaceRadar() {
+            const hr = Math.max(1, parseInt(document.getElementById('pace-hr')?.value, 10) || 1);
+            const min = Math.max(0, Math.min(59, parseInt(document.getElementById('pace-min')?.value, 10) || 0));
+            const totalSec = hr * 3600 + min * 60;
+            const distKm = 21.0975;
+            const paceSecPerKm = totalSec / distKm;
+
+            const paceM = Math.floor(paceSecPerKm / 60);
+            const paceS = Math.round(paceSecPerKm % 60);
+            const startMin = 9 * 60; // 09:00 起跑
+
+            const elPace = document.getElementById('radar-pace');
+            const elFinish = document.getElementById('radar-finish-clock');
+            const elWindow = document.getElementById('radar-parents-window');
+            if (elPace) elPace.textContent = `${paceM}:${String(paceS).padStart(2, '0')} /km`;
+            if (elFinish) elFinish.textContent = formatClock(startMin, totalSec);
+            if (elWindow) elWindow.textContent = `${formatClock(startMin, totalSec - 480)} – ${formatClock(startMin, totalSec + 300)}`;
+
+            const checkpoints = [
+                { km: 5, label: '5K 里程碑', note: '💧 穩住心率不爆衝，第 1 次補水' },
+                { km: 10, label: '10K 里程碑', note: '💧 進入巡航巡速，補水＋電解質' },
+                { km: 15, label: '15K 里程碑', note: '🔥 牛磺酸發威，注意雨天路面標線防滑' },
+                { km: 20, label: '20K 最後 1.1K', note: '🚀 準備進入 Sun Arena，全力衝刺！' },
+                { km: 21.0975, label: '🏁 21.1K 終點', note: '📸 微笑舉手衝線！爸媽正在看台錄影！' }
+            ];
+
+            const tbody = document.getElementById('radar-splits-body');
+            if (tbody) {
+                tbody.innerHTML = checkpoints.map(cp => {
+                    const elapsed = paceSecPerKm * cp.km;
+                    const isFinish = cp.km > 21;
+                    return `<tr class="${isFinish ? 'bg-rose-50 font-bold text-rose-900' : 'text-slate-700'}">
+                        <td class="p-3">${cp.label}</td>
+                        <td class="p-3 font-mono">${formatElapsed(elapsed)}</td>
+                        <td class="p-3 font-mono font-bold text-indigo-700">${formatClock(startMin, elapsed)}</td>
+                        <td class="p-3 text-xs">${cp.note}</td>
+                    </tr>`;
+                }).join('');
+            }
+        }
+
+        // ==========================================
+        // 📝 7. 採購願望清單 & 隨手記帳 (localStorage)
+        // ==========================================
+        const WISHLIST_KEY = 'ise_2026_wishlist_v1';
+        const DEFAULT_WISHLIST = [
+            { id: 1, name: '高島屋 B2 清酒（九平次 / 作 / 蓬萊泉）', cat: '🍶 清酒伴手禮', jpy: 12000, done: false },
+            { id: 2, name: '千里馬藥局（合利他命 / EVE / 休足時間）', cat: '💊 藥妝電器', jpy: 15000, done: false },
+            { id: 3, name: '坂角總本舖蝦餅 & 赤福餅（伴手禮）', cat: '🍶 清酒伴手禮', jpy: 6000, done: false }
+        ];
+
+        function loadWishlist() {
+            try {
+                const raw = localStorage.getItem(WISHLIST_KEY);
+                return raw ? JSON.parse(raw) : DEFAULT_WISHLIST.map(item => ({ ...item }));
+            } catch (e) {
+                return DEFAULT_WISHLIST.map(item => ({ ...item }));
+            }
+        }
+
+        function saveWishlist(items) {
+            try { localStorage.setItem(WISHLIST_KEY, JSON.stringify(items)); } catch (e) {}
+        }
+
+        function addWishItem() {
+            const nameEl = document.getElementById('wish-name');
+            const catEl = document.getElementById('wish-cat');
+            const jpyEl = document.getElementById('wish-jpy');
+            const name = nameEl?.value.trim();
+            if (!name) return;
+
+            const items = loadWishlist();
+            items.unshift({
+                id: Date.now(),
+                name,
+                cat: catEl?.value || '🍶 清酒伴手禮',
+                jpy: Math.max(0, parseInt(jpyEl?.value, 10) || 0),
+                done: false
+            });
+            saveWishlist(items);
+            if (nameEl) nameEl.value = '';
+            if (jpyEl) jpyEl.value = '';
+            renderWishlist();
+        }
+
+        function toggleWishItem(id) {
+            const items = loadWishlist().map(item => item.id === id ? { ...item, done: !item.done } : item);
+            saveWishlist(items);
+            renderWishlist();
+        }
+
+        function deleteWishItem(id) {
+            const items = loadWishlist().filter(item => item.id !== id);
+            saveWishlist(items);
+            renderWishlist();
+        }
+
+        function resetDefaultWishlist() {
+            saveWishlist(DEFAULT_WISHLIST.map(item => ({ ...item })));
+            renderWishlist();
+        }
+
+        function renderWishlist() {
+            const container = document.getElementById('wishlist-container');
+            if (!container) return;
+            const items = loadWishlist();
+            const rate = parseFloat(document.getElementById('fx-rate')?.value) || 0.215;
+
+            const totalJpy = items.filter(i => i.done).reduce((sum, i) => sum + (i.jpy || 0), 0);
+            const totalTwd = Math.round(totalJpy * rate);
+
+            const elJpy = document.getElementById('expense-total-jpy');
+            const elTwd = document.getElementById('expense-total-twd');
+            if (elJpy) elJpy.textContent = `¥ ${totalJpy.toLocaleString()}`;
+            if (elTwd) elTwd.textContent = `≈ NT$ ${totalTwd.toLocaleString()}`;
+
+            if (items.length === 0) {
+                container.innerHTML = '<div class="py-6 text-center text-sm text-slate-400">目前尚無項目，在上方輸入品項與日幣金額即可新增！</div>';
+                return;
+            }
+
+            container.innerHTML = items.map(item => `
+                <div class="py-3 flex items-center justify-between gap-3">
+                    <label class="check-item flex items-center gap-3 cursor-pointer select-none flex-1 min-w-0">
+                        <input type="checkbox" ${item.done ? 'checked' : ''} onchange="toggleWishItem(${item.id})" class="w-4 h-4 accent-teal-600 shrink-0">
+                        <span class="text-sm font-bold text-slate-800 truncate">${item.name}</span>
+                        <span class="hidden sm:inline-block text-[11px] px-2 py-0.5 bg-slate-100 text-slate-600 rounded-full shrink-0">${item.cat}</span>
+                    </label>
+                    <div class="flex items-center gap-2.5 shrink-0">
+                        <div class="text-right">
+                            <div class="text-sm font-mono font-black ${item.done ? 'text-teal-700' : 'text-slate-700'}">¥ ${(item.jpy || 0).toLocaleString()}</div>
+                            <div class="text-[11px] font-mono text-slate-400">NT$ ${Math.round((item.jpy || 0) * rate).toLocaleString()}</div>
+                        </div>
+                        <button onclick="deleteWishItem(${item.id})" title="刪除" class="p-1.5 text-slate-400 hover:text-rose-600 transition no-print">🗑️</button>
+                    </div>
+                </div>
+            `).join('');
         }
 
         // ==========================================
@@ -998,6 +1490,8 @@
             initPasscodeGate();
             initChecklists();
             initCurrencyCalc();
+            calcPaceRadar();
+            renderWishlist();
         });
     </script>
 </body>
